@@ -24,7 +24,8 @@ Research compiled **December 2026** as shared context for the Experts21 team of 
 | 8 | [08-marketing.md](08-marketing.md) | Brand positioning, launch plan, channels, budget |
 | 9 | [09-risks.md](09-risks.md) | Biggest risks, ranked, with mitigations |
 | — | [sources.md](sources.md) | All sources consulted |
-| — | [expert-roster.md](expert-roster.md) | Expert agents to build, their job descriptions, and the shared skills they need |
+| — | [expert-roster.md](expert-roster.md) | The agent team (built in `.claude/agents/`) and shared skills (`.claude/skills/`) |
+| — | [decision-log.md](decision-log.md) | Decisions the consultant has accepted |
 
 ## Executive summary
 
@@ -37,7 +38,7 @@ Research compiled **December 2026** as shared context for the Experts21 team of 
 
 ## Suggested expert-agent roles (for the next phase)
 
-The full roster of 21 experts and 29 shared skills is in [expert-roster.md](expert-roster.md). The summary below groups them by research area.
+The team is built: 23 agents (21 experts plus an orchestrator and a meta agent) and 31 shared skills. See [expert-roster.md](expert-roster.md) and the root `CLAUDE.md` for how to use them. The summary below groups the experts by research area.
 
 | Agent | Primary docs |
 |-------|-------------|
