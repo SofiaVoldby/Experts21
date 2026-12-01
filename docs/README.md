@@ -24,6 +24,7 @@ Research compiled **December 2026** as shared context for the Experts21 team of 
 | 8 | [08-marketing.md](08-marketing.md) | Brand positioning, launch plan, channels, budget |
 | 9 | [09-risks.md](09-risks.md) | Biggest risks, ranked, with mitigations |
 | — | [sources.md](sources.md) | All sources consulted |
+| — | [expert-roster.md](expert-roster.md) | Expert agents to build, their job descriptions, and the shared skills they need |
 
 ## Executive summary
 
@@ -35,6 +36,8 @@ Research compiled **December 2026** as shared context for the Experts21 team of 
 6. **Top risks:** an over-priced lease, permit delays, hurricane and insurance costs, volatile green-coffee prices, summer tourism seasonality and the low price anchor set by $1.50–$2.50 Cuban cafecito.
 
 ## Suggested expert-agent roles (for the next phase)
+
+The full roster of 21 experts and 29 shared skills is in [expert-roster.md](expert-roster.md). The summary below groups them by research area.
 
 | Agent | Primary docs |
 |-------|-------------|
