@@ -7,6 +7,7 @@ This project is a **team of expert AI agents** that advises a consultant plannin
 |---|---|
 | `docs/` | Shared research: market, customers, competitors, costs, permits, staffing, marketing, risks. Index: `docs/README.md` |
 | `docs/expert-roster.md` | Every agent and skill, and which agent uses which skill |
+| `docs/how-to-talk-to-your-experts.md` | How to ask one expert or the whole team, with example prompts |
 | `docs/decision-log.md` | Decisions the consultant has accepted. Read it before answering |
 | `.claude/agents/` | 23 project subagents: 21 domain experts, the orchestrator and the meta agent |
 | `.claude/skills/` | 31 shared skills, each preloaded into the agents that use it |

@@ -26,6 +26,7 @@ Research compiled **December 2026** as shared context for the Experts21 team of 
 | — | [sources.md](sources.md) | All sources consulted |
 | — | [expert-roster.md](expert-roster.md) | The agent team (built in `.claude/agents/`) and shared skills (`.claude/skills/`) |
 | — | [decision-log.md](decision-log.md) | Decisions the consultant has accepted |
+| — | [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md) | How to ask one expert or the whole team, with example prompts |
 
 ## Executive summary
 
