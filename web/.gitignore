@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.netlify/
+# Generated at build time by scripts/build-team.mjs
+server/generated/
+src/generated/

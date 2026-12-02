@@ -16,6 +16,7 @@ This project is a **team of expert AI agents** that advises a consultant plannin
 | `work/` | Agent outputs: `work/answers/` for combined answers, `work/<agent>/` for deliverables |
 | `.claude/settings.json` | Sets `CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH=2` so the orchestrator, itself a subagent, can delegate to experts |
 | `exports/` | Agents packaged as standalone Claude skills (zip) for upload at claude.ai > Customize > Skills. Build one with `python3 scripts/export_agent_skill.py <agent-name>` |
+| `web/` | React chat app for the whole team, deployed on Netlify (Claude calls run in Netlify Functions). Root `netlify.toml` builds it. See `web/README.md` |
 | `sdk/` | Node.js script that asks Marcus (market-research-analyst) a question via the Claude Agent SDK. See `sdk/README.md` |
 | `scripts/validate_team.py` | Checks agent and skill files and their sync with these docs |
 

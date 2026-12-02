@@ -1,0 +1,36 @@
+# Netlify builds the web app in web/ with no extra settings in the UI.
+# The only thing to set in Netlify is the ANTHROPIC_API_KEY environment
+# variable (and optionally ACCESS_PASSWORD). See web/README.md.
+
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Single-page app: send unknown paths to index.html. /api/* is handled by the
+# functions' own `config.path`, which takes precedence over this rule.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "same-origin"
+
+# Local development with `npx netlify-cli dev` (see web/README.md).
+[dev]
+  command = "npm run dev"
+  targetPort = 5173
+  port = 8888
+  framework = "#custom"
