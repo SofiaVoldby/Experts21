@@ -51,7 +51,7 @@ Agent names to use (full list in [expert-roster.md](expert-roster.md)):
 - **Marketing:** `brand-strategist`, `digital-marketer`, `pr-partnerships-manager`
 - **Risk:** `risk-insurance-advisor`
 
-To change the team itself, ask the meta agent:
+To change the team itself, ask the meta agent, Theo:
 
 ```
 @agent-agent-architect Add an expert for running an espresso cart at events, and give it the skills it needs.
@@ -85,7 +85,20 @@ Each of these is written to make the orchestrator coordinate several experts and
 ```
 **Likely experts:** `engagement-lead`, `permitting-specialist`, `buildout-manager`, `equipment-engineer`, `people-hr-lead`, `technology-lead`, `operations-manager`, `financial-analyst`, `risk-insurance-advisor`
 
-## 4. Tips for better answers
+## 4. Give an expert your own documents
+
+Each agent has a folder, `knowledge/<agent-name>/`, and reads it **before every answer**. Drop in quotes, leases, broker flyers, data exports or notes, and the expert will use them and cite them. Each folder's `README.md` lists what belongs there.
+
+```
+knowledge/site-selection-advisor/2026-12-02-edgewater-broker-flyer.pdf
+knowledge/financial-analyst/2026-12-02-contractor-bid-a.pdf
+```
+
+Then just ask: `@agent-site-selection-advisor Review the Edgewater flyer in your knowledge folder. Is the rent reasonable?`
+
+Every expert has a name, such as Rosa (site selection), David (finance) or Carmen (permits), and signs its answers. See [agent-brains.md](agent-brains.md) for the full cast and which model each one runs on.
+
+## 5. Tips for better answers
 
 - **Give the facts you already know:** neighbourhood, square footage, rent, budget, opening date. Experts can't ask you follow-up questions mid-task, so they will state assumptions where facts are missing.
 - **Ask for one decision.** "Which should we choose and why?" gets a clearer answer than "tell me about locations".

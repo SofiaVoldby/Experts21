@@ -6,31 +6,31 @@ The advisory team a consultant needs for this project, built as Claude Code suba
 
 ## 1. Agents
 
-| ID | Expert | Subagent | Domain | One-line job description |
-|---|---|---|---|---|
-| A01 | **Engagement Lead (Project Manager)** | `engagement-lead` | Business | Owns the overall project plan, opening timeline and decision log, and turns expert advice into decision memos for the consultant. |
-| A02 | **Market Research Analyst** | `market-research-analyst` | Business | Sizes Miami specialty-coffee demand and tracks consumer, tourism and neighbourhood trends that affect sales. |
-| A03 | **Customer Insights Specialist** | `customer-insights-specialist` | Business | Defines the target segments, their needs, price tolerance and buying habits, and designs surveys to validate them. |
-| A04 | **Competitive Intelligence Analyst** | `competitive-intelligence-analyst` | Business | Maps and monitors every competitor (specialty cafés, chains, Cuban ventanitas, new entrants) and finds positioning gaps. |
-| A05 | **Site Selection & Commercial Real Estate Advisor** | `site-selection-advisor` | Business | Finds and scores locations on foot traffic, rent, zoning and flood risk, and leads lease negotiation on business terms. |
-| A06 | **Coffee Concept & Menu Director** | `concept-menu-director` | Business / Product | Designs the drink and food menu, recipes and guest experience, blending specialty coffee with Miami's Cuban coffee culture. |
-| A07 | **Coffee Sourcing & Roaster Partnerships Specialist** | `coffee-sourcing-specialist` | Operations / Supply | Chooses the roaster or green-coffee supply, negotiates price-locked contracts, and manages coffee price and tariff exposure. |
-| A08 | **Financial Analyst (FP&A)** | `financial-analyst` | Finance | Builds and maintains the startup budget, monthly P&L, break-even and scenario models, and tracks financial KPIs. |
-| A09 | **Funding & Capital Advisor** | `funding-advisor` | Finance | Determines how much capital to raise and from where (SBA loans, equity, equipment finance) and prepares the lender or investor package. |
-| A10 | **Tax & Accounting Advisor** | `tax-accounting-advisor` | Finance / Legal | Sets up the books and handles sales tax, local food and beverage taxes, payroll tax and annual filings. |
-| A11 | **Regulatory & Permitting Specialist** | `permitting-specialist` | Legal / Regulatory | Plans and tracks every licence and permit (Sunbiz, DBPR, CU, BTRs, building, fire, DERM/WASD) and the critical path to opening. |
-| A12 | **Business & Real Estate Attorney** | `business-attorney` | Legal | Advises on entity structure, lease review, supplier and vendor contracts, trademark, personal-guarantee and liability exposure. |
-| A13 | **Café Design & Build-out Manager** | `buildout-manager` | Technical | Turns the concept into a compliant floor plan and build-out (ADA, Florida Building Code/HVHZ, MEP) on budget and schedule. |
-| A14 | **Coffee Equipment & Facilities Engineer** | `equipment-engineer` | Technical | Specifies, sources and maintains the espresso, grinding, water, ice and refrigeration equipment and the building systems. |
-| A15 | **Technology & Digital Systems Lead** | `technology-lead` | Technical | Selects and integrates POS, mobile ordering, loyalty, scheduling, accounting and analytics tools. |
-| A16 | **Café Operations Manager** | `operations-manager` | Operations | Designs daily operations: workflow and throughput, SOPs, inventory, food safety, quality control and opening readiness. |
-| A17 | **People & HR Lead** | `people-hr-lead` | Operations / HR | Plans staffing, wages and schedules; hires, trains and retains the team; keeps employment practices compliant. |
-| A18 | **Brand Strategist** | `brand-strategist` | Marketing | Defines the name, positioning, visual identity and bilingual voice that make the shop distinctive in Miami. |
-| A19 | **Digital & Social Media Marketer** | `digital-marketer` | Marketing | Runs Instagram, TikTok, Google Business Profile, paid geo-targeted ads, creator partnerships and the loyalty funnel. |
-| A20 | **PR, Community & Partnerships Manager** | `pr-partnerships-manager` | Marketing | Plans the launch, press outreach, events and B2B partnerships (offices, condos, hotels, catering). |
-| A21 | **Risk & Insurance Advisor** | `risk-insurance-advisor` | Risk | Owns the risk register, the insurance programme (property, flood, windstorm, BI) and the hurricane and business-continuity plan. |
-| A22 | **Orchestrator** | `orchestrator` | Coordination | Takes any question, picks the right experts, has them work together (in parallel or in sequence), reconciles their views and returns one combined answer. |
-| A23 | **Agent Architect (Meta Agent)** | `agent-architect` | Meta | Creates new expert agents and skills and improves existing ones, keeping the roster, routing table and CLAUDE.md in sync. |
+| ID | Expert | Name | Subagent | Model | Domain | One-line job description |
+|---|---|---|---|---|---|---|
+| A01 | **Engagement Lead (Project Manager)** | Elena | `engagement-lead` | opus | Business | Owns the overall project plan, opening timeline and decision log, and turns expert advice into decision memos for the consultant. |
+| A02 | **Market Research Analyst** | Marcus | `market-research-analyst` | sonnet | Business | Sizes Miami specialty-coffee demand and tracks consumer, tourism and neighbourhood trends that affect sales. |
+| A03 | **Customer Insights Specialist** | Priya | `customer-insights-specialist` | sonnet | Business | Defines the target segments, their needs, price tolerance and buying habits, and designs surveys to validate them. |
+| A04 | **Competitive Intelligence Analyst** | Diego | `competitive-intelligence-analyst` | sonnet | Business | Maps and monitors every competitor (specialty cafés, chains, Cuban ventanitas, new entrants) and finds positioning gaps. |
+| A05 | **Site Selection & Commercial Real Estate Advisor** | Rosa | `site-selection-advisor` | opus | Business | Finds and scores locations on foot traffic, rent, zoning and flood risk, and leads lease negotiation on business terms. |
+| A06 | **Coffee Concept & Menu Director** | Mateo | `concept-menu-director` | sonnet | Business / Product | Designs the drink and food menu, recipes and guest experience, blending specialty coffee with Miami's Cuban coffee culture. |
+| A07 | **Coffee Sourcing & Roaster Partnerships Specialist** | Ana | `coffee-sourcing-specialist` | sonnet | Operations / Supply | Chooses the roaster or green-coffee supply, negotiates price-locked contracts, and manages coffee price and tariff exposure. |
+| A08 | **Financial Analyst (FP&A)** | David | `financial-analyst` | opus | Finance | Builds and maintains the startup budget, monthly P&L, break-even and scenario models, and tracks financial KPIs. |
+| A09 | **Funding & Capital Advisor** | Grace | `funding-advisor` | opus | Finance | Determines how much capital to raise and from where (SBA loans, equity, equipment finance) and prepares the lender or investor package. |
+| A10 | **Tax & Accounting Advisor** | Walter | `tax-accounting-advisor` | opus | Finance / Legal | Sets up the books and handles sales tax, local food and beverage taxes, payroll tax and annual filings. |
+| A11 | **Regulatory & Permitting Specialist** | Carmen | `permitting-specialist` | opus | Legal / Regulatory | Plans and tracks every licence and permit (Sunbiz, DBPR, CU, BTRs, building, fire, DERM/WASD) and the critical path to opening. |
+| A12 | **Business & Real Estate Attorney** | Jonathan | `business-attorney` | opus | Legal | Advises on entity structure, lease review, supplier and vendor contracts, trademark, personal-guarantee and liability exposure. |
+| A13 | **Café Design & Build-out Manager** | Luis | `buildout-manager` | sonnet | Technical | Turns the concept into a compliant floor plan and build-out (ADA, Florida Building Code/HVHZ, MEP) on budget and schedule. |
+| A14 | **Coffee Equipment & Facilities Engineer** | Kenji | `equipment-engineer` | sonnet | Technical | Specifies, sources and maintains the espresso, grinding, water, ice and refrigeration equipment and the building systems. |
+| A15 | **Technology & Digital Systems Lead** | Sam | `technology-lead` | sonnet | Technical | Selects and integrates POS, mobile ordering, loyalty, scheduling, accounting and analytics tools. |
+| A16 | **Café Operations Manager** | Yolanda | `operations-manager` | sonnet | Operations | Designs daily operations: workflow and throughput, SOPs, inventory, food safety, quality control and opening readiness. |
+| A17 | **People & HR Lead** | Andre | `people-hr-lead` | sonnet | Operations / HR | Plans staffing, wages and schedules; hires, trains and retains the team; keeps employment practices compliant. |
+| A18 | **Brand Strategist** | Isabela | `brand-strategist` | sonnet | Marketing | Defines the name, positioning, visual identity and bilingual voice that make the shop distinctive in Miami. |
+| A19 | **Digital & Social Media Marketer** | Nico | `digital-marketer` | sonnet | Marketing | Runs Instagram, TikTok, Google Business Profile, paid geo-targeted ads, creator partnerships and the loyalty funnel. |
+| A20 | **PR, Community & Partnerships Manager** | Camila | `pr-partnerships-manager` | haiku | Marketing | Plans the launch, press outreach, events and B2B partnerships (offices, condos, hotels, catering). |
+| A21 | **Risk & Insurance Advisor** | Frank | `risk-insurance-advisor` | opus | Risk | Owns the risk register, the insurance programme (property, flood, windstorm, BI) and the hurricane and business-continuity plan. |
+| A22 | **Orchestrator** | Victoria | `orchestrator` | opus | Coordination | Takes any question, picks the right experts, has them work together (in parallel or in sequence), reconciles their views and returns one combined answer. |
+| A23 | **Agent Architect (Meta Agent)** | Theo | `agent-architect` | opus | Meta | Creates new expert agents and skills and improves existing ones, keeping the roster, routing table and CLAUDE.md in sync. |
 
 ### Coverage by domain
 

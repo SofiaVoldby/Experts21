@@ -89,6 +89,15 @@ for f in sorted(AGENTS_DIR.rglob("*.md")):
     tools_str = ", ".join(tools) if isinstance(tools, list) else str(tools)
     if name not in COORDINATORS and re.search(r"\bAgent\b", tools_str):
         warnings.append(f"{rel}: expert agents should not have the Agent tool")
+    model = fm.get("model")
+    if model not in {"opus", "sonnet", "haiku", "inherit", "fable"} and not str(model or "").startswith("claude-"):
+        errors.append(f"{rel}: set model to opus, sonnet or haiku (got {model!r})")
+    if not (ROOT / "knowledge" / name / "README.md").exists():
+        errors.append(f"{rel}: missing knowledge/{name}/README.md")
+    if f"knowledge/{name}/" not in body:
+        errors.append(f"{rel}: body must tell the agent to read knowledge/{name}/ first")
+    if "## Who you are" not in body:
+        errors.append(f"{rel}: missing 'Who you are' personality section")
     agents[name] = fm
 
 for s in skills:
@@ -108,6 +117,11 @@ def check_mentions(path, names, what, exclude=()):
 check_mentions("docs/expert-roster.md", agents, "agent")
 check_mentions("docs/expert-roster.md", skills, "skill")
 check_mentions("CLAUDE.md", agents, "agent")
+check_mentions("docs/agent-brains.md", agents, "agent")
+check_mentions("knowledge/README.md", agents, "agent")
+for d in (ROOT / "knowledge").iterdir() if (ROOT / "knowledge").exists() else []:
+    if d.is_dir() and d.name not in agents:
+        warnings.append(f"knowledge/{d.name}/ has no matching agent")
 check_mentions(".claude/skills/team-orchestration/SKILL.md", agents, "agent", exclude={"orchestrator"})
 
 for w in warnings: print("WARN ", w)

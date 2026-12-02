@@ -46,14 +46,24 @@ description: <what it does + when to use it; key use case first; <= ~1,500 chars
 
 ## Project conventions (must keep in sync)
 1. **Every agent** preloads the core skills `sourced-research`, `miami-local-knowledge` and `decision-memos`.
-2. **Every agent body starts with** `Roster ID: Axx`, then mission, responsibilities, key docs, how to work, hand-offs and guardrails.
-3. **Every skill** is used by at least one agent, and lists its facts with tags and pointers to `docs/`.
-4. **When adding, renaming or removing an agent or skill, update all of these:**
+2. **Every agent body starts with** `Roster ID: Axx`, then "Who you are", mission, responsibilities, key docs, how to work, hand-offs and guardrails.
+   - **Who you are:** a unique first name, a voice and a working style.
+   - **How to work:** step 1 must be "Always read your knowledge folder first".
+3. **Every agent sets `model:`.**
+   - `opus` for deep strategy, legal and finance judgment.
+   - `sonnet` for most specialist work.
+   - `haiku` for fast, simple lookups.
+
+   Record the choice, the reason and the persona in `docs/agent-brains.md`.
+4. **Every agent has `knowledge/<agent-name>/README.md`,** listing the documents that belong there. Also add a row to `knowledge/README.md`.
+5. **Every skill** is used by at least one agent, and lists its facts with tags and pointers to `docs/`.
+6. **When adding, renaming or removing an agent or skill, update all of these:**
    - `docs/expert-roster.md` (agent table, skill table, skills-per-agent table)
    - the routing table in `.claude/skills/team-orchestration/SKILL.md`
    - the team table in `CLAUDE.md`
-5. **Run `python3 scripts/validate_team.py`** and fix every error before finishing.
-6. **Keep the team size within 10–50 agents.** Prefer extending an existing agent or skill over creating overlap.
+   - `docs/agent-brains.md`
+7. **Run `python3 scripts/validate_team.py`** and fix every error before finishing.
+8. **Keep the team size within 10–50 agents.** Prefer extending an existing agent or skill over creating overlap.
 
 ## Improving an existing agent or skill
 1. Read the file and the roster.

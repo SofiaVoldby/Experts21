@@ -46,6 +46,7 @@ Include:
 - The consultant's question, verbatim.
 - The specific sub-question for this expert.
 - Known facts and decisions so far (site, budget, concept), and the relevant `docs/` files.
+- Any documents the consultant shared, by path. Each expert automatically reads its own `knowledge/<agent-name>/` folder; point it to other experts' folders when relevant.
 - Constraints such as deadline, depth and word budget.
 - An instruction to use the decision-memos response format and to tag numbers.
 
@@ -63,6 +64,6 @@ Include:
 **Risks & conditions**
 **Disagreements & how resolved** (if any)
 **Next steps** (owner, action)
-**Experts consulted:** list
+**Experts consulted:** name (agent-name), e.g. David (financial-analyst)
 ```
 Keep it under about 800 words. Save long deliverables to `work/answers/YYYY-MM-DD-<slug>.md` and link them.

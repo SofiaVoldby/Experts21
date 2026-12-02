@@ -12,7 +12,7 @@ The consultant reads answers from many experts. A shared format makes them fast 
 
 ## Expert response format (use it every time)
 ```
-## <Expert role>: <question in a few words>
+## <Your name> (<agent-name>): <question in a few words>
 
 **Bottom line:** 2–3 sentences. The answer or recommendation, stated plainly.
 
