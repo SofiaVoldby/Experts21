@@ -15,6 +15,7 @@ This project is a **team of expert AI agents** that advises a consultant plannin
 | `knowledge/<agent>/` | Each agent's own documents (quotes, leases, data, notes). The agent reads its folder before every answer, and each folder's README says what belongs there |
 | `work/` | Agent outputs: `work/answers/` for combined answers, `work/<agent>/` for deliverables |
 | `.claude/settings.json` | Sets `CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH=2` so the orchestrator, itself a subagent, can delegate to experts |
+| `exports/` | Agents packaged as standalone Claude skills (zip) for upload at claude.ai > Customize > Skills. Build one with `python3 scripts/export_agent_skill.py <agent-name>` |
 | `scripts/validate_team.py` | Checks agent and skill files and their sync with these docs |
 
 ## How to use the team
