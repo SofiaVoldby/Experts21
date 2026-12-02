@@ -1,0 +1,15 @@
+{
+  "name": "experts21-sdk",
+  "version": "1.0.0",
+  "description": "Ask Marcus (market-research-analyst) via the Claude Agent SDK",
+  "main": "ask-marcus.mjs",
+  "scripts": {
+    "ask": "node ask-marcus.mjs",
+    "check": "node ask-marcus.mjs --check"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.334"
+  },
+  "type": "module",
+  "private": true
+}
